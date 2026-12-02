@@ -1,4 +1,5 @@
-🚧 # This Project is currently under development
+ > 🛠️ **This project is currently under development.**
+
 # BorderWise : International Tourist Compliance & Restriction Matrix
 
 **BorderWise** is a pre-flight border, customs, and cultural rulebook web application that compares a traveler's home country against their destination. Everyday OTC medicines, kitchen spices, and normal habits at home can trigger heavy fines or detention abroad, BorderWise surfaces those differences before you fly.
